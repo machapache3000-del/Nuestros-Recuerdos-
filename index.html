@@ -250,23 +250,131 @@
   <script>
     // EDITA AQUÍ TUS MENSAJES (puedes cambiar el del día siguiente hasta antes de medianoche)
     const contenidoDias = {
-      1: {
-        titulo: "Comienza diciembre",
-        mensaje: "Feliz 1 de diciembre. Gracias por hacer mis días más bonitos."
-      },
-      2: {
-        titulo: "Pequeño recuerdo",
-        mensaje: "Hoy me acordé de lo bien que la pasamos la última vez que nos vimos."
-      },
-      3: {
-        titulo: "Vale especial",
-        mensaje: "Este mensaje vale por un abrazo largo y un momento tranquilo juntos."
-      }
-      // Agrega más días así:
-      // 4: {
-      //   titulo: "Título del día 4",
-      //   mensaje: "Escribe aquí lo que quieras decirle."
-      // },
+        1: {
+    titulo: "Un propósito claro",
+    mensaje: "Desde que llegaste, amor, mi vida entera tiene un propósito claro."
+  },
+  2: {
+    titulo: "Lo que es solo mío",
+    mensaje: "Amor, quisiera guardar tu cerebro, el mismo con el cual me pensaste; tus ojos, para que solo me miren; tener tu corazón en un frasco y ver lo que late por mí. Quiero arrancar tu piel para taparme con ella, como la calidez de tu amor; quiero abrirte el pecho y sacar tus pulmones para que no respires el aire de alguien más. Te amo tanto que guardaría tus huesos para tenerte cerca de mí; me comería cada parte de tu carne para que estemos juntos siempre."
+  },
+  3: {
+    titulo: "Vale por unas papas",
+    mensaje: "Vale por: Te compraré unas papas."
+  },
+  4: {
+    titulo: "Contigo cambió todo",
+    mensaje: "Desde que llegaste, amor, el mundo cambió de forma y de color, y entendí que lo que antes creía sentir no era amor. Me enamoré de ti como jamás pensé que pudiera amar, con una fuerza tan inmensa que a veces hasta me cuesta respirar. Eres tan especial para mí que roza lo absurdo, lo desmedido, mi niña hermosa, eres el centro de mis días, mi paz, mi todo y mi sentido. Contigo se borraron las dudas, las sombras y las viejas heridas, porque en tu mirada encontré la certeza más pura de mi vida. Sé que tú eres distinta, mi dulce princesa, que tu corazón es leal y verdadero, que contigo no existen los miedos ni el amor pasajero. Eres infinitamente mejor que cualquier historia que haya vivido, la luz que por fin me rescató de todo lo que había dolido. No puedo ni quiero imaginar un mañana donde no estés a mi lado, porque sin ti me moriría de tristeza, quedaría vacío y quebrado. No sé soltarte, no puedo dejarte, mi Ashley, mi alma ya te pertenece, y cada segundo que paso contigo este sentimiento solo crece. Por eso hoy te digo, mi Mariana, con el alma abierta y sin dudar, que eres tú la mujer con la que me quiero casar. Quiero despertar contigo el resto de mis mañanas, construir nuestro hogar, cumplir juntos todas nuestras ganas, amarte sin medida hasta que el tiempo nos vuelva viejitos, y demostrarte cada día que lo nuestro es infinito."
+  },
+  5: {
+    titulo: "Café, donas y tu risa",
+    mensaje: "Me acuerdo cuando fuimos por café y donas y te manchaste la playera; hasta en esos momentos simples me haces el más feliz."
+  },
+  6: {
+    titulo: "Tu mirada de trofeo",
+    mensaje: "Tus ojos son tan bellos y hermosos. Cada vez que los veo me vuelven loco. Por favor, que no dejen de mirarme, que no dejen de verme, porque solo quiero que me miren a mí. Son tan hermosos que te los voy a cortar y ponérmelos de trofeo para admirarlos cada mañana. ¿Sería hermoso, no crees?"
+  },
+  7: {
+    titulo: "Petición especial",
+    mensaje: "Petición especial: Quiero una foto de tus patitas con las medias."
+  },
+  8: {
+    titulo: "Solo de mi propiedad",
+    mensaje: "Eres solo de mi propiedad, solo para mí. No te comparto con nadie más, no te acerques a otras personas, no le hables a alguien más, no le sonrías a nadie más, no mires a alguien más, no agarres a alguien más, no voltees por alguien más, no susurres con alguien más, no llores con alguien más, no grites con alguien más. Solo quiero que estés para mí y para nadie más."
+  },
+  9: {
+    titulo: "Mi dulce princesa",
+    mensaje: "Eres distinta a cualquiera, mi dulce princesa, eres lo que más amo con todo mi corazón, amor."
+  },
+  10: {
+    titulo: "Tus ojos me atraparon",
+    mensaje: "Me encantan tus ojos porque recuerdo que cuando me enamoré de ti nos estábamos besando; cuando terminamos vi tus ojos y me atraparon. Esos ojos que me veían con tanto amor me hicieron decidir en ese momento que los cuidaría y que solo me querrían a mí para siempre."
+  },
+  11: {
+    titulo: "Cafecito con pan",
+    mensaje: "Vale por: Ven, te voy a preparar un cafecito con pan."
+  },
+  12: {
+    titulo: "Detalles que amo",
+    mensaje: "Bueno, no es recuerdo, pero sí amo tus cartas, los detalles que me das; amo todo lo que hagas con tus manitos o lo que me llegues a comprar, lo atesoro y lo guardo siempre."
+  },
+  13: {
+    titulo: "Vale por unas papas",
+    mensaje: "Vale por: Te compraré unas papas."
+  },
+  14: {
+    titulo: "Cafecito con pan",
+    mensaje: "Vale por: Ven, te voy a preparar un cafecito con pan."
+  },
+  15: {
+    titulo: "Vale por un pan",
+    mensaje: "Vale por: Te compraré un pan."
+  },
+  16: {
+    titulo: "Mi calma y locura",
+    mensaje: "Eres el centro de mis días, mi Ashley, mi calma y mi mayor locura."
+  },
+  17: {
+    titulo: "Cafecito con pan",
+    mensaje: "Vale por: Ven, te voy a preparar un cafecito con pan."
+  },
+  18: {
+    titulo: "Mi vida entera",
+    mensaje: "Por todo lo que eres y lo que me haces sentir, mi Mariana, te entrego mi vida entera, hoy y hasta el final de mis días."
+  },
+  19: {
+    titulo: "Luz en mis sombras",
+    mensaje: "Eres la única luz capaz de iluminar las sombras más profundas de mi alma, mi vida."
+  },
+  20: {
+    titulo: "Abrazado a ti",
+    mensaje: "Aunque el mundo entero ardiera hasta volverse cenizas, yo me quedaría abrazado a ti en medio de la oscuridad."
+  },
+  21: {
+    titulo: "Devoción eterna",
+    mensaje: "Te amo con una devoción tan oscura y eterna que ni el tiempo ni la muerte podrían separarme de ti, mi niña."
+  },
+  22: {
+    titulo: "Mi dulce obsesión",
+    mensaje: "Eres mi dulce obsesión, el único latido que mantiene vivo este corazón que antes estaba frío."
+  },
+  23: {
+    titulo: "Cadenas invisibles",
+    mensaje: "Mi alma está atada a la tuya con cadenas invisibles que jamás pienso soltar, mi princesa."
+  },
+  24: {
+    titulo: "Mi único refugio",
+    mensaje: "En la penumbra de mis noches más largas, tu recuerdo es el único refugio que me salva."
+  },
+  25: {
+    titulo: "Abismo de tu mirada",
+    mensaje: "Si la eternidad existe, la quiero pasar perdido en el abismo de tu mirada, mi Ashley."
+  },
+  26: {
+    titulo: "Mi pecado favorito",
+    mensaje: "Eres mi pecado favorito y la única redención que necesito para sentir que estoy vivo."
+  },
+  27: {
+    titulo: "Más fuerte que la oscuridad",
+    mensaje: "Contigo no le temo a ninguna sombra, porque nuestro amor es más fuerte que cualquier oscuridad."
+  },
+  28: {
+    titulo: "En cada suspiro y sombra",
+    mensaje: "Me perteneces en cada suspiro y te pertenezco en cada sombra, hasta el último segundo de mi existencia."
+  },
+  29: {
+    titulo: "Principio y fin",
+    mensaje: "Eres el principio y el fin de todo lo que soy, mi eternidad entera en una sola persona."
+  },
+  30: {
+    titulo: "Un amor que no se apaga",
+    mensaje: "La pasión que siento por ti es un fuego que no se apaga ni un solo segundo. ¿Te casarías conmigo, mi linda Ashley?"
+  },
+  31: {
+    titulo: "Gracias por todo, mi amor",
+    mensaje: "Gracias por todo, mi amor. Sé que no siempre te demuestro mi amor como quieres, pero para mí es hacer este tipo de detalles, como prepararte tu página web donde te digo cada día cuánto te amo, enojarme cuando me alejan de ti, hacer que seas feliz con cosas que te gustan como papas, comida, o simplemente comprándote cosas porque te amo demasiado, demasiado."
+  },
+
     };
 
     const ahora = new Date();
